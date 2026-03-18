@@ -1,0 +1,12 @@
+[
+  { "_id": "PM001", "id_anggota": "A001", "id_buku": "B001", "id_petugas": "P001", "tanggal_pinjam": "2026-01-05", "tanggal_kembali": "2026-01-19", "tanggal_dikembalikan": "2026-01-18", "status": "dikembalikan" },
+  { "_id": "PM002", "id_anggota": "A002", "id_buku": "B002", "id_petugas": "P002", "tanggal_pinjam": "2026-01-10", "tanggal_kembali": "2026-01-24", "tanggal_dikembalikan": null, "status": "dipinjam" },
+  { "_id": "PM003", "id_anggota": "A003", "id_buku": "B003", "id_petugas": "P001", "tanggal_pinjam": "2026-01-15", "tanggal_kembali": "2026-01-29", "tanggal_dikembalikan": "2026-01-28", "status": "dikembalikan" },
+  { "_id": "PM004", "id_anggota": "A001", "id_buku": "B005", "id_petugas": "P003", "tanggal_pinjam": "2026-02-01", "tanggal_kembali": "2026-02-15", "tanggal_dikembalikan": null, "status": "dipinjam" },
+  { "_id": "PM005", "id_anggota": "A004", "id_buku": "B001", "id_petugas": "P002", "tanggal_pinjam": "2026-02-05", "tanggal_kembali": "2026-02-19", "tanggal_dikembalikan": "2026-02-17", "status": "dikembalikan" },
+  { "_id": "PM006", "id_anggota": "A005", "id_buku": "B004", "id_petugas": "P001", "tanggal_pinjam": "2026-02-10", "tanggal_kembali": "2026-02-24", "tanggal_dikembalikan": null, "status": "dipinjam" },
+  { "_id": "PM007", "id_anggota": "A002", "id_buku": "B006", "id_petugas": "P003", "tanggal_pinjam": "2026-02-20", "tanggal_kembali": "2026-03-06", "tanggal_dikembalikan": "2026-03-04", "status": "dikembalikan" },
+  { "_id": "PM008", "id_anggota": "A006", "id_buku": "B007", "id_petugas": "P002", "tanggal_pinjam": "2026-03-01", "tanggal_kembali": "2026-03-15", "tanggal_dikembalikan": null, "status": "dipinjam" },
+  { "_id": "PM009", "id_anggota": "A003", "id_buku": "B008", "id_petugas": "P001", "tanggal_pinjam": "2026-03-05", "tanggal_kembali": "2026-03-19", "tanggal_dikembalikan": null, "status": "dipinjam" },
+  { "_id": "PM010", "id_anggota": "A004", "id_buku": "B002", "id_petugas": "P003", "tanggal_pinjam": "2026-03-10", "tanggal_kembali": "2026-03-24", "tanggal_dikembalikan": null, "status": "dipinjam" }
+]

@@ -1,0 +1,8 @@
+[
+  { "_id": "A001", "nama": "Budi Setiawan", "email": "budi.setiawan@email.com", "telepon": "081234567890", "alamat": "Jl. Merdeka No. 12, Semarang", "tanggal_daftar": "2024-01-10" },
+  { "_id": "A002", "nama": "Siti Nurhaliza", "email": "siti.nurhaliza@email.com", "telepon": "082345678901", "alamat": "Jl. Sudirman No. 45, Semarang", "tanggal_daftar": "2024-02-15" },
+  { "_id": "A003", "nama": "Eko Prasetyo", "email": "eko.prasetyo@email.com", "telepon": "083456789012", "alamat": "Jl. Diponegoro No. 8, Semarang", "tanggal_daftar": "2024-03-20" },
+  { "_id": "A004", "nama": "Dewi Lestari", "email": "dewi.lestari@email.com", "telepon": "084567890123", "alamat": "Jl. Gajah Mada No. 33, Semarang", "tanggal_daftar": "2024-04-05" },
+  { "_id": "A005", "nama": "Fajar Nugroho", "email": "fajar.nugroho@email.com", "telepon": "085678901234", "alamat": "Jl. Pemuda No. 17, Semarang", "tanggal_daftar": "2024-05-12" },
+  { "_id": "A006", "nama": "Ratna Sari", "email": "ratna.sari@email.com", "telepon": "086789012345", "alamat": "Jl. Pahlawan No. 21, Semarang", "tanggal_daftar": "2024-06-18" }
+]

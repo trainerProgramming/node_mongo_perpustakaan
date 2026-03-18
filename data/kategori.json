@@ -1,0 +1,7 @@
+[
+  { "_id": "KAT001", "nama_kategori": "Pemrograman", "deskripsi": "Buku-buku tentang bahasa pemrograman dan pengembangan perangkat lunak" },
+  { "_id": "KAT002", "nama_kategori": "Basis Data", "deskripsi": "Buku tentang sistem manajemen basis data dan SQL/NoSQL" },
+  { "_id": "KAT003", "nama_kategori": "Jaringan Komputer", "deskripsi": "Buku tentang infrastruktur jaringan, protokol, dan keamanan jaringan" },
+  { "_id": "KAT004", "nama_kategori": "Matematika", "deskripsi": "Buku matematika umum dan matematika untuk ilmu komputer" },
+  { "_id": "KAT005", "nama_kategori": "Sistem Operasi", "deskripsi": "Buku tentang konsep dan implementasi sistem operasi" }
+]

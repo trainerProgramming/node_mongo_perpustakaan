@@ -1,0 +1,10 @@
+[
+  { "_id": "B001", "judul": "Dasar Pemrograman Python", "pengarang": "Ahmad Fauzi", "penerbit": "TechPress", "tahun_terbit": 2021, "id_kategori": "KAT001", "stok": 10 },
+  { "_id": "B002", "judul": "Basis Data Relasional & SQL", "pengarang": "Dewi Kartika", "penerbit": "InfoMedia", "tahun_terbit": 2020, "id_kategori": "KAT002", "stok": 7 },
+  { "_id": "B003", "judul": "Pemrograman Web dengan JavaScript", "pengarang": "Rizky Pratama", "penerbit": "CodeBook", "tahun_terbit": 2022, "id_kategori": "KAT001", "stok": 5 },
+  { "_id": "B004", "judul": "Jaringan Komputer Modern", "pengarang": "Siti Rahma", "penerbit": "NetPublish", "tahun_terbit": 2019, "id_kategori": "KAT003", "stok": 4 },
+  { "_id": "B005", "judul": "MongoDB untuk Pemula", "pengarang": "Hendra Wijaya", "penerbit": "DataPress", "tahun_terbit": 2023, "id_kategori": "KAT002", "stok": 8 },
+  { "_id": "B006", "judul": "Aljabar Linear dan Matriks", "pengarang": "Nur Hidayah", "penerbit": "EduMath", "tahun_terbit": 2018, "id_kategori": "KAT004", "stok": 6 },
+  { "_id": "B007", "judul": "Sistem Operasi Linux", "pengarang": "Bayu Santoso", "penerbit": "OpenSource Press", "tahun_terbit": 2021, "id_kategori": "KAT005", "stok": 3 },
+  { "_id": "B008", "judul": "Keamanan Jaringan dan Kriptografi", "pengarang": "Laila Anggraini", "penerbit": "SecureBook", "tahun_terbit": 2022, "id_kategori": "KAT003", "stok": 5 }
+]

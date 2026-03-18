@@ -1,0 +1,5 @@
+[
+  { "_id": "P001", "nama": "Admin Satu", "email": "admin1@perpustakaan.com", "telepon": "021-1234567", "jabatan": "Kepala Perpustakaan", "tanggal_bergabung": "2020-01-15" },
+  { "_id": "P002", "nama": "Admin Dua", "email": "admin2@perpustakaan.com", "telepon": "021-2345678", "jabatan": "Staff Perpustakaan", "tanggal_bergabung": "2021-03-10" },
+  { "_id": "P003", "nama": "Admin Tiga", "email": "admin3@perpustakaan.com", "telepon": "021-3456789", "jabatan": "Staff Perpustakaan", "tanggal_bergabung": "2022-07-20" }
+]
